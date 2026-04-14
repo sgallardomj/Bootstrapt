@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallardo Meléndez | Freelancer</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=krub:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --blanco: #ffffff;
+            --negro: #000000;
+            --primario: #1b7695;
+            --secundario: #83bbce;
+            --tercero: #506adc;
+        }
+
+        html {
+            font-size: 62.5%;
+            box-sizing: border-box;
+        }
+
+        *, *:before, *:after {
+            box-sizing: inherit;
+        }
+
+        body {
+            font-size: 16px;
+            font-family: 'Krub', sans-serif;
+            background-image: linear-gradient(to top, #dfe 0%, var(--blanco) 100%);
+            margin: 0;
+        }
+
+        /* Hero Original con tu imagen y overlays */
+        .hero {
+            background-image: url(hero2.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            height: 45rem;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .contenido-hero {
+            position: absolute;
+            background-color: rgba(0, 0, 0, .7);
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Tu Barra de navegación */
+        .nav-bg {
+            background-color: var(--primario);
+        }
+
+        .navegacion-principal a {
+            color: var(--blanco);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 2rem;
+            padding: 1rem;
+            transition: all .3s ease;
+            display: inline-block; /* Para el hover */
+        }
+
+        .navegacion-principal a:hover {
+            background-color: var(--secundario);
+            color: var(--negro);
+            border-radius: 0.5rem;
+        }
+
+        /* Tus Servicios con efecto hover sutil */
+        .servicio {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+            transition: transform .3s ease, box-shadow .3s ease;
+            border-radius: 1rem;
+            text-align: center;
+        }
+
+        .servicio:hover {
+            transform: translateY(-5px);
+            background-color: var(--blanco);
+            box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .servicio .iconos {
+            height: 15rem;
+            width: 15rem;
+            background-color: var(--secundario);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        /* Tu Formulario con el borde superior */
+        .formulario {
+            background-color: var(--secundario);
+            width: min(60rem, 100%);
+            margin: 0 auto;
+            padding: 2rem;
+            border-radius: 1rem;
+            border-top: 8px solid var(--tercero);
+        }
+
+        .formulario legend {
+            text-align: center;
+            font-size: 1.8rem;
+            text-transform: uppercase;
+            font-weight: 700;
+            margin-bottom: 2rem;
+            color: var(--blanco);
+        }
+
+        /* Inputs compatibles con tu diseño */
+        .input-text {
+            width: 100%;
+            border: none;
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        /* --- RESTAURANDO TU .BOTON ORIGINAL --- */
+        .boton {
+            background-color: var(--tercero); /* Tu color azul/morado original */
+            color: var(--blanco);
+            padding: 1rem 3rem; /* Tu espaciado original */
+            font-size: 2rem;
+            text-transform: uppercase;
+            font-weight: bold;
+            border-radius: 0.5rem;
+            width: 100%; /* Para que ocupe todo el ancho en el formulario */
+            text-align: center;
+            
+            /* --- ESTO ELIMINA EL REBORDE NEGRO NATIVO --- */
+            border: none; 
+            
+            cursor: pointer;
+            transition: background-color .3s ease;
+            display: inline-block; /* Importante para el botón de Contactar */
+            text-decoration: none; /* Quita el subrayado si es un enlace */
+        }
+
+        /* Estado Hover de tu botón original */
+        .boton:hover {
+            background-color: var(--primario);
+        }
+
+        /* Ajuste específico para el botón del Hero para que no sea 100% ancho */
+        .hero .boton {
+            width: auto;
+            margin-top: 2rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            margin-top: 5rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="py-5 bg-white shadow-sm mb-0">
+        <h1 class="text-center display-4 fw-bold m-0">Sebastián Gallardo Meléndez <span class="fs-2" style="color: var(--primario);"> Freelancer </span> </h1>
+    </header>
+
+    <div class="nav-bg sticky-top shadow">
+        <nav class="navegacion-principal container d-flex flex-wrap justify-content-center py-2">
+            <a href="#">Inicio</a>
+            <a href="#">Sobre mi</a>
+            <a href="#">Clientes</a>
+            <a href="#">Contacto</a>
+        </nav>
+    </div>
+
+    <section class="hero">
+        <div class="contenido-hero text-white text-center">
+            <h2 class="display-3 fw-bold">Diseño y desarrollo web <span>Freelancer</span></h2>
+            <div class="d-flex justify-content-center align-items-center my-4">
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon-tabler icon-tabler-map-pin" width="40" height="40" viewBox="0 0 24 24" stroke-width="1.5" stroke="#066c7a" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="11" r="3" />
+                    <path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.828 0l-4.244-4.243a8 8 0 1 1 11.314 0z" />
+                </svg>
+                <p class="fs-3 ms-2 mb-0"> México, CDMX </p>
+            </div>
+            <a class="boton shadow" href="#">Contactar</a>
+        </div>
+    </section>
+
+    <main class="container my-5 bg-white p-5 shadow-sm rounded">
+        <h2 class="text-center mb-5 display-5 fw-bold">Mis Servicios</h2>
+        
+        <div class="row g-4 servicios">
+            <div class="col-md-4">
+                <section class="servicio h-100">
+                    <h3>Diseño Web</h3>
+                    <div class="iconos">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 21a9 9 0 0 1 0 -18c4.97 0 9 3.582 9 8c0 1.06 -.474 2.078 -1.318 2.828c-.844 .75 -1.989 1.172 -3.182 1.172h-2.5a2 2 0 0 0 -1 3.75a1.3 1.3 0 0 1 -1 2.25" />
+                            <path d="M8.5 10.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+                            <path d="M12.5 7.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+                            <path d="M16.5 10.5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+                        </svg>
+                    </div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque nec bibendum erat.</p>
+                </section>
+            </div>
+
+            <div class="col-md-4">
+                <section class="servicio h-100">
+                    <h3>Aplicaciones Web</h3>
+                    <div class="iconos">
+                        <div class="d-flex align-items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M15.079 5.999l.239 .012c1.43 .097 3.434 1.013 4.508 2.586a1 1 0 0 1 -.344 1.44c-.05 .028 -.372 .158 -.497 .217a4.15 4.15 0 0 0 -.722 .431c-.614 .461 -.948 1.009 -.942 1.694c.01 .885 .339 1.454 .907 1.846c.208 .143 .436 .253 .666 .33c.126 .043 .426 .116 .444 .122a1 1 0 0 1 .662 .942c0 2.621 -3.04 6.381 -5.286 6.381c-.79 0 -1.272 -.091 -1.983 -.315l-.098 -.031c-.463 -.146 -.702 -.192 -1.133 -.192c-.52 0 -.863 .06 -1.518 .237l-.197 .053c-.575 .153 -.964 .226 -1.5 .248c-2.749 0 -5.285 -5.093 -5.285 -9.072c0 -3.87 1.786 -6.92 5.286 -6.92c.297 0 .598 .045 .909 .128c.403 .107 .774 .26 1.296 .508c.787 .374 .948 .44 1.009 .44h.016c.03 -.003 .128 -.047 1.056 -.457c1.061 -.467 1.864 -.685 2.746 -.616l-.24 -.012z" /><path d="M14 1a1 1 0 0 1 1 1a3 3 0 0 1 -3 3a1 1 0 0 1 -1 -1a3 3 0 0 1 3 -3z" /></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10l0 6" /><path d="M20 10l0 6" /><path d="M7 9h10v8a1 1 0 0 1 -1 1h-8a1 1 0 0 1 -1 -1v-8a5 5 0 0 1 10 0" /><path d="M8 3l1 2" /><path d="M16 3l-1 2" /><path d="M9 18l0 3" /><path d="M15 18l0 3" /></svg>
+                        </div>
+                    </div>
+                    <p>Maecenas sagittis nec eros eget imperdiet.</p>
+                </section>
+            </div>
+
+            <div class="col-md-4">
+                <section class="servicio h-100">
+                    <h3>E-Commerce</h3>
+                    <div class="iconos">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="currentColor"><path d="M6 2a1 1 0 0 1 .993 .883l.007 .117v1.068l13.071 .935a1 1 0 0 1 .929 1.024l-.01 .114l-1 7a1 1 0 0 1 -.877 .853l-.113 .006h-12v2h10a3 3 0 1 1 -2.995 3.176l-.005 -.176l.005 -.176c.017 -.288 .074 -.564 .166 -.824h-5.342a3 3 0 1 1 -5.824 1.176l-.005 -.176l.005 -.176a3.002 3.002 0 0 1 1.995 -2.654v-12.17h-1a1 1 0 0 1 -.993 -.883l-.007 -.117a1 1 0 0 1 .883 -.993l.117 -.007h2zm0 16a1 1 0 1 0 0 2a1 1 0 0 0 0 -2zm11 0a1 1 0 1 0 0 2a1 1 0 0 0 0 -2z" /></svg>
+                    </div>
+                    <p>Ut iaculis elit a dolor faucibus ultrices.</p>
+                </section>
+            </div>
+        </div>
+
+        <h2 class="text-center mt-5 mb-4 display-6">Contacto</h2>
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <form class="formulario shadow-lg border-0" style="border-top: 8px solid var(--tercero) !important;">
+                    <fieldset class="border-0">
+                        <legend>Contáctame</legend>
+                        <div class="row g-3">
+                            <div class="col-md-6 mb-3">
+                                <label class="text-white fw-bold d-block mb-2">Nombre</label>
+                                <input class="input-text form-control border-0" type="text" placeholder="Tu nombre">
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="text-white fw-bold d-block mb-2">Teléfono</label>
+                                <input class="input-text form-control border-0" type="tel" placeholder="Tu teléfono">
+                            </div>
+                            <div class="col-12 mb-3">
+                                <label class="text-white fw-bold d-block mb-2">Correo</label>
+                                <input class="input-text form-control border-0" type="email" placeholder="Tu E-mail">
+                            </div>
+                            <div class="col-12 mb-3">
+                                <label class="text-white fw-bold d-block mb-2">Mensaje</label>
+                                <textarea class="input-text form-control border-0" rows="5"></textarea>
+                            </div>
+                        </div>
+                        <input class="boton mt-3 shadow" type="submit" value="Enviar">
+                    </fieldset>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer bg-light border-top mt-5 py-4">
+        <p class="mb-0 fw-bold">© 2026 Sebastián Gallardo Meléndez. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
